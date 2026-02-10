@@ -4,12 +4,14 @@
     {
         static void Main(string[] args)
         {
-            var names = "Name";
+            Console.WriteLine("Ввидите имя");
+            string Name = Console.ReadLine();
 
-            for (int i = names.Length; i >= 0; i--)
+            for (int i = Name.Length - 1; i >= 0; i--)
             {
-                Console.WriteLine(names[i] + " ");
+                Console.WriteLine(Name[i] + " ");
             }
+            Console.ReadKey();
         }
     }
 }
